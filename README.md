@@ -53,7 +53,7 @@ Bugs may occur. Please report them in the T6 Requiem Discord server. Include the
 
 - Requiem / Black Ops II decompilation project and its contributors
 - Project Unbound / https://discord.gg/yUz2YqxnU
-- Project Requiem / https://discord.gg/TSsKEG9bw
+- Project Requiem / https://discord.gg/FGAJkchE38
 
 ## Disclaimer
 
