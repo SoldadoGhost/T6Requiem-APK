@@ -1,11 +1,18 @@
 <div align="center">
   <img src="https://github.com/user-attachments/assets/6d982e96-1e7a-44ee-bd8d-98a8ab8e2824" alt="T6 Requiem" width="720" />
   <h1>T6 Requiem — Android</h1>
-  <p>Native ARM64 port of <strong>Call of Duty: Black Ops II</strong> for Android, Vulkan and using DXVK Arm.</p>
+  <p>Native ARM64 port of <strong>Call of Duty: Black Ops II</strong> for Android, Native Vulkan and also DXVK are available.</p>
 </div>
 
-Make sure to also check the BO2 Requiem port for [Nintendo Switch](https://github.com/HDErick/BO2-Requiem-NX)
----
+# Current Crossplay Network #
+- [Android](https://github.com/SoldadoGhost/T6Requiem-APK)
+- [Nintendo Wii U](https://github.com/tonytrawl/bo2-unbound)
+- [Nintendo Switch](https://github.com/HDErick/BO2-Requiem-NX)
+- [Nintendo Switch 2](https://github.com/HDErick/BO2-Requiem-NX)
+- SOON: Xbox One/Series
+- SOON: PC Client
+- SOON: Linux handhelds (R36S , R36H)
+- SOON: PsVITA
 
 ## Features
 
