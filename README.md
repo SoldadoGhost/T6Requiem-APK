@@ -4,6 +4,42 @@
   <p>Native ARM64 port of <strong>Call of Duty: Black Ops II</strong> for Android, Native Vulkan and also DXVK are available.</p>
 </div>
 
+# T6Requiem 2.5
+
+## New Features
+
+- Added Barracks.
+- Added profile progression system.
+- Added a new Workshop interface for browsing and managing mods.
+- Added GSR support for Adreno GPUs.
+- Added separate Multiplayer profiles for Host Match/Matchmaking and Host Match with Unlock All.
+- Added OpenGL ES API (experimental).
+- Added error log export functionality.
+
+## Fixes
+
+- Fixed black screens when using Medium and High Depth of Field settings.
+- Fixed Vulkan rendering issues involving multi-mip textures.
+- Fixed Vulkan out-of-device-memory errors.
+- Fixed several rendering and pipeline synchronization issues.
+- Fixed various crash issues.
+- Fixed an issue where keyboard and mouse settings were not being saved.
+- Fixed the WRITE_FAILED error when launching the game.
+
+## Improvements
+
+- Improved Vulkan rendering and resource synchronization.
+- Improved GPU compatibility, including fixes for PowerVR depth-format filtering limitations.
+- Improved pipeline compilation priority to reduce missing weapon and hand rendering.
+- Improved GPU memory management and recovery from allocation failures.
+- Improved Android storage handling with atomic writes and Storage Access Framework fallback.
+
+**Requirements:** An Arm64 device with Vulkan 1.0 or OpenGL ES 3.2 support is required.
+
+## Nintendo Switch
+
+Be sure to also check out the BO2 Requiem version for [Nintendo Switch](https://github.com/HDErick/BO2-Requiem-NX/releases/latest).
+
 # Current Crossplay Network #
 - [Android](https://github.com/SoldadoGhost/T6Requiem-APK)
 - [Nintendo Wii U](https://github.com/tonytrawl/bo2-unbound)
